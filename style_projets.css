@@ -1,0 +1,76 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #1d1a1a;
+    color: white;
+    font-family: Arial,Helvetica, sans-serif;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-width: 80px ;
+    padding: 20px 10%;
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+p{
+    font-size: 20px;
+    color: blanchedalmond;
+    font-weight: 600;
+}
+nav a{
+    font-size: 16px;
+    color: rgb(251, 183, 105);
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 25px;
+    transition:  .3s;
+}
+nav a:hover, 
+nav a.active {
+    color: white;
+}
+h3{
+    margin-top: 100px;
+    color: blanchedalmond;
+    font-weight: bold;
+    font-size: 32px;
+}
+.logrest{
+    margin-top: 100px;
+    padding: 0 30px 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: transparent;
+    gap: 25px;
+}
+.info{
+    border: 2px solid rgb(251, 183, 105);
+    border-radius: 12px;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 140px;
+}
+.info h4{
+    font-size: 25px;
+    color: rgb(251, 183, 105);
+    text-decoration: underline;
+}
+.info p{
+    font-size: 20px;
+}
